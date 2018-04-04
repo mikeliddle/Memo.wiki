@@ -9,7 +9,7 @@ The terms used in this Privacy Policy have the same meanings as in our Terms and
 
 ### Information Collection and Use
 
-For a better experience, while using our Service, I may require you to provide us with certain personally identifiable information, including but not limited to First name, reminder phrases. The information that I request is retained on your device and is not collected by me in any way
+For a better experience, while using our Service, I may require you to provide us with certain personally identifiable information, including but not limited to first name and reminder phrases. The information that I request is retained securely and can be deleted by the end user.
 
 The app does use third party services that may collect information used to identify you.
 
