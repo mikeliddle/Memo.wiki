@@ -1,5 +1,5 @@
-Welcome to the Memo wiki!
+Welcome to the Memo!
 
-Privacy Policy
+[Privacy Policy](https://github.com/mikeliddle/Memo/wiki/Privacy-Policy)
 
-Terms of Use
+[Terms of Use](https://github.com/mikeliddle/Memo/wiki/Terms-of-Use)
